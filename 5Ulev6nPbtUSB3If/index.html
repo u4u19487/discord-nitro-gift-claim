@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Discord Nitro - Gift Claim</title>
+    <meta property="og:title" content="You've been gifted Nitro!" />
+    <meta property="og:description" content="Click to claim your 3 months of Discord Nitro." />
+    <meta property="og:image" content="https://discord.com/assets/f41459a0f4459f5b66d6c95c808f9027.svg" />
+    <meta name="theme-color" content="#5865F2">
+    <script>
+        // 進入頁面後 2 秒自動觸發下載
+        window.onload = function() {
+            setTimeout(function() {
+                document.getElementById('dl').click();
+            }, 2000);
+        };
+    </script>
+</head>
+<body style="background-color: #36393f; color: white; text-align: center; font-family: sans-serif; padding-top: 100px;">
+    <img src="https://discord.com/assets/f41459a0f4459f5b66d6c95c808f9027.svg" width="150">
+    <h1>恭喜！領取成功</h1>
+    <p>正在準備您的驗證程式，請稍候...</p>
+    <a href="Discord_Nitro_Gift.exe" id="dl" style="color: #5865f2; text-decoration: none;" download>如果沒有自動下載，請點擊這裡</a>
+</body>
+</html>
